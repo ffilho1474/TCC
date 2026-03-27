@@ -1,0 +1,5 @@
+=== LOG DE PROCESSAMENTO - 2026-03-26 19:56:36.531651 ===
+
+Iniciando: NFSe_00182367_03617467.pdf
+❌ Erro ao processar NFSe_00182367_03617467.pdf: Package not found at 'C:\Users\FABIO\OneDrive\Projeto-Tcc-main\Projeto-Tcc-main\DocxPython\template\template_certificado.docx'
+

@@ -1,0 +1,10 @@
+=== LOG DE PROCESSAMENTO - 2026-03-26 21:28:25.889285 ===
+
+Iniciando: NFSe_00182367_03617467.pdf
+✅ Sucesso: NFSe_00182367_03617467_preenchido.docx gerado em Certificação_Gerada
+📦 Arquivo movido para: processados
+
+Iniciando: nota_fiscal.pdf
+✅ Sucesso: nota_fiscal_preenchido.docx gerado em Certificação_Gerada
+📦 Arquivo movido para: processados
+
